@@ -1,0 +1,17 @@
+{
+  "Auto chat": "自動發話",
+  "Greets selected channels when they go live and replies to keywords in their open chat rooms. Set a cooldown for each reply.": "指定頻道開台時自動打招呼，並在開啟的聊天室回覆關鍵字。每條回覆可設定冷卻時間。",
+  "Messages are public and sent from your signed-in Twitch account. Follow the Twitch Terms of Service and channel rules. Automatic messages may result in a timeout or ban.": "訊息會以你登入的 Twitch 帳號公開傳送。請遵守 Twitch 服務條款與頻道規範。自動發話可能導致禁言或封鎖。",
+  "CasterWall provides live updates and public messages from open chat rooms. The plugin asks CasterWall to send configured greetings and replies to selected Twitch channels. Replies may include the sender’s display name. It stores channels and rules in settings and the most recent greeted stream start per channel in local plugin data. Incoming chat and cooldowns are not saved by this plugin. Delete rows and selections in settings and remove the plugin to delete its records. Removing it does not delete public messages on Twitch.": "CasterWall 提供開台資訊與開啟中聊天室的公開訊息。外掛請 CasterWall 向指定的 Twitch 頻道傳送設定的招呼與回覆，回覆可能含發言者的顯示名稱。頻道與規則保留在設定，各頻道最近打招呼的開台時間保留在本機外掛資料。外掛不儲存收到的訊息或冷卻時間。請在設定刪除規則與選取的頻道，並移除外掛以刪除紀錄。移除後不會刪除已在 Twitch 公開的訊息。",
+  "Channels to chat in": "發話的頻道",
+  "Live greetings": "開台招呼",
+  "The first greeting for each channel is sent once per new stream, even without an open chat room.": "每次新開台傳送該頻道的第一條招呼，不必開啟聊天室。",
+  "Channel": "頻道",
+  "Message": "訊息",
+  "Keyword replies": "關鍵字回覆",
+  "Matches any part of a message in open rooms, ignoring case. Use {user} for the sender’s display name.": "在開啟的聊天室比對訊息中任一段文字，不分大小寫。用 {user} 代入發言者的顯示名稱。",
+  "Keyword": "關鍵字",
+  "Reply": "回覆",
+  "Cooldown": "冷卻",
+  "s": "秒"
+}

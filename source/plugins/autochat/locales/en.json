@@ -1,0 +1,17 @@
+{
+  "Auto chat": "Auto chat",
+  "Greets selected channels when they go live and replies to keywords in their open chat rooms. Set a cooldown for each reply.": "Greets selected channels when they go live and replies to keywords in their open chat rooms. Set a cooldown for each reply.",
+  "Messages are public and sent from your signed-in Twitch account. Follow the Twitch Terms of Service and channel rules. Automatic messages may result in a timeout or ban.": "Messages are public and sent from your signed-in Twitch account. Follow the Twitch Terms of Service and channel rules. Automatic messages may result in a timeout or ban.",
+  "CasterWall provides live updates and public messages from open chat rooms. The plugin asks CasterWall to send configured greetings and replies to selected Twitch channels. Replies may include the sender’s display name. It stores channels and rules in settings and the most recent greeted stream start per channel in local plugin data. Incoming chat and cooldowns are not saved by this plugin. Delete rows and selections in settings and remove the plugin to delete its records. Removing it does not delete public messages on Twitch.": "CasterWall provides live updates and public messages from open chat rooms. The plugin asks CasterWall to send configured greetings and replies to selected Twitch channels. Replies may include the sender’s display name. It stores channels and rules in settings and the most recent greeted stream start per channel in local plugin data. Incoming chat and cooldowns are not saved by this plugin. Delete rows and selections in settings and remove the plugin to delete its records. Removing it does not delete public messages on Twitch.",
+  "Channels to chat in": "Channels to chat in",
+  "Live greetings": "Live greetings",
+  "The first greeting for each channel is sent once per new stream, even without an open chat room.": "The first greeting for each channel is sent once per new stream, even without an open chat room.",
+  "Channel": "Channel",
+  "Message": "Message",
+  "Keyword replies": "Keyword replies",
+  "Matches any part of a message in open rooms, ignoring case. Use {user} for the sender’s display name.": "Matches any part of a message in open rooms, ignoring case. Use {user} for the sender’s display name.",
+  "Keyword": "Keyword",
+  "Reply": "Reply",
+  "Cooldown": "Cooldown",
+  "s": "s"
+}

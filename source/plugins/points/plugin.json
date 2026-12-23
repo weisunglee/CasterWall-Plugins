@@ -1,0 +1,20 @@
+{
+  "format": 2,
+  "id": "points",
+  "name": "Channel points",
+  "author": "Hannya Studio",
+  "version": "1.0.6",
+  "requires": "0.6.0",
+  "description": "Fixed mode checks rewards on the visible wall and accrues for up to two channels you pick. Rotation automatically accrues and claims for up to two playing channels at a time.",
+  "notice": "Experimental. This plugin uses Twitch interfaces that Twitch does not document for third parties, and it acts under the Twitch account you link. Twitch has not authorized this use. Read the Twitch Developer Services Agreement and the Twitch Terms of Service and decide for yourself whether to use it. Twitch can change or block these interfaces at any time and can restrict an app or an account that uses them, so the account you link carries the risk.",
+  "privacy": "This plugin connects only to Twitch. It compares your CasterWall account ID with the linked Twitch account and uses that link to request display names, balances and rewards and to claim rewards. It requests stream segment information and sends simulated watch reports with the channel, category and watch time for channels that accrue.\nFixed mode checks all playing channels in the visible layout and accrues only for channels you pick, including background playback during Patrol. Rotation automatically checks, claims and accrues for up to two playing channels. During Patrol, including pauses, rotation uses only channels from the manual layout playing in the foreground or background.\nThis device stores the link token in the system credential store, the mode and manual selection in settings, and today's channel names, logins, claim results, totals and last successful claim times by account and channel. Balances and reward hashes may remain through the following day. A settings ZIP contains only the mode and manual selection.\nClear history deletes the current account's details, totals, claim times and balance cache. Removing the plugin deletes the token and history but keeps settings. Unlinking deletes the token. To revoke access at Twitch, use Connections in Twitch settings.",
+  "permissions": {"hosts": ["*.twitch.tv", "static.twitchcdn.net", "*.ttvnw.net"], "secrets": true, "wall": true, "account": true},
+  "settings": [
+    {
+      "key": "mode", "label": "Collection mode", "type": "choice", "default": "fixed", "presentation": "segmented",
+      "options": [{"value": "fixed", "label": "Fixed"}, {"value": "rotation", "label": "Rotation"}],
+      "hint": "Fixed keeps your manual selection. Rotation automatically chooses up to two playing channels for both accrual and reward claims."
+    },
+    {"key": "accrual", "label": "Channels that accrue channel points", "type": "text", "default": "", "max": 2000, "hidden": true}
+  ]
+}

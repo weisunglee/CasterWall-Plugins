@@ -1,0 +1,39 @@
+{
+  "format": 3,
+  "id": "streamerbot",
+  "name": "Streamer.bot rewards",
+  "author": "Hannya Studio",
+  "version": "1.0.6",
+  "requires": "0.7.0",
+  "description": "Lets viewers control the stream wall by redeeming Twitch channel points. It reads the redemptions from the Streamer.bot WebSocket Server on this computer.",
+  "privacy": "This plugin connects only to the Streamer.bot WebSocket Server on this computer, at 127.0.0.1 and the port you set. Streamer.bot sends it the channel-point redemptions of the broadcaster's account, each with the reward title, the viewer who redeemed it and the text they entered. The plugin uses the reward title and the entered text to send a command to the stream wall and keeps nothing from the event. A channel that a viewer adds stays on the stream wall and is saved with the wall by CasterWall. The plugin also checks whether Streamer.bot is connected to Twitch and discards the account details returned with that check.\nThe port, the password and the reward titles are stored on this device. The password is stored in plain text and is used only to authenticate to Streamer.bot. A settings ZIP carries only the reward titles you changed. The plugin sends nothing to the internet.",
+  "permissions": { "loopback": true, "wall": true },
+  "help": {
+    "steps": [
+      "Download Streamer.bot and extract the ZIP. On Windows, run Streamer.bot.exe.",
+      "Open Servers/Clients → WebSocket Server. Turn on Auto Start, then click Start Server.",
+      "Keep Address at 127.0.0.1 and Endpoint at /. Match Port below (default 8080). If Authentication is on, enter the Password below.",
+      "Turn on Connect to Streamer.bot below."
+    ],
+    "links": [
+      {
+        "label": "Download Streamer.bot",
+        "url": "https://streamer.bot/downloads"
+      }
+    ]
+  },
+  "settings": [
+    { "key": "enabled", "label": "Connect to Streamer.bot", "type": "toggle", "default": true, "local": true },
+    { "key": "port", "label": "Port", "type": "number", "default": 8080, "min": 1, "max": 65535, "local": true, "hint": "The port of the WebSocket Server in Streamer.bot." },
+    { "key": "password", "label": "Password", "type": "password", "default": "", "max": 256, "hint": "Leave empty when authentication is off in Streamer.bot." },
+    { "key": "slots", "label": "Show slot numbers", "type": "text", "default": "Show slot numbers", "max": 96, "hint": "Reward title · no input" },
+    { "key": "add", "label": "Add channel", "type": "text", "default": "Add channel", "max": 96, "hint": "Reward title · input: channel [slot]" },
+    { "key": "remove", "label": "Remove stream by slot", "type": "text", "default": "Remove stream", "max": 96, "hint": "Reward title · input: slot" },
+    { "key": "swap", "label": "Swap two slots", "type": "text", "default": "Swap slots", "max": 96, "hint": "Reward title · input: slot slot" },
+    { "key": "layout", "label": "Switch layout by number", "type": "text", "default": "Switch layout", "max": 96, "hint": "Reward title · input: layout number" },
+    { "key": "focus", "label": "Select slot", "type": "text", "default": "Focus slot", "max": 96, "hint": "Reward title · input: slot" },
+    { "key": "zoom", "label": "Enlarge slot by number", "type": "text", "default": "Enlarge slot", "max": 96, "hint": "Reward title · input: slot" },
+    { "key": "unzoom", "label": "Restore layout", "type": "text", "default": "Restore layout", "max": 96, "hint": "Reward title · no input" },
+    { "key": "volume", "label": "Set volume", "type": "text", "default": "Set volume", "max": 96, "hint": "Reward title · input: slot volume" }
+  ]
+}

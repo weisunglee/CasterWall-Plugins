@@ -1,0 +1,30 @@
+{
+  "format": 2,
+  "id": "autojoin",
+  "name": "Auto join live follows",
+  "author": "Hannya Studio",
+  "version": "1.1.0",
+  "requires": "0.6.15",
+  "description": "Adds selected followed channels when they go live. Choose whether to remove them when they go offline.",
+  "notice": "Joining starts playback and uses network bandwidth. Manual channels and locked slots stay in place. Automatic changes pause during Patrol.",
+  "privacy": "Receives live updates and wall positions from CasterWall. Sends wall commands to CasterWall, which plays streams from Twitch. The plugin makes no external requests. Settings store selected channels and removal preference. Local plugin data stores the channels it placed, their names, positions and stream start times. It also remembers closed channel logins and their stream start times across restarts and sign-ins. Remove the plugin to delete this data. Clear selections in Settings or use Clear local data to erase settings.",
+  "permissions": {
+    "follows": true,
+    "wall": true
+  },
+  "settings": [
+    {
+      "key": "channels",
+      "type": "channels",
+      "label": "Channels",
+      "default": [],
+      "max": 64
+    },
+    {
+      "key": "remove",
+      "type": "toggle",
+      "label": "Remove when offline",
+      "default": true
+    }
+  ]
+}

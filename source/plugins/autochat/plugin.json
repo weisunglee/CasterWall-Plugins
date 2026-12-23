@@ -1,0 +1,86 @@
+{
+  "format": 2,
+  "id": "autochat",
+  "name": "Auto chat",
+  "author": "Hannya Studio",
+  "version": "1.0.1",
+  "requires": "0.6.16",
+  "description": "Greets selected channels when they go live and replies to keywords in their open chat rooms. Set a cooldown for each reply.",
+  "notice": "Messages are public and sent from your signed-in Twitch account. Follow the Twitch Terms of Service and channel rules. Automatic messages may result in a timeout or ban.",
+  "privacy": "CasterWall provides live updates and public messages from open chat rooms. The plugin asks CasterWall to send configured greetings and replies to selected Twitch channels. Replies may include the sender’s display name. It stores channels and rules in settings and the most recent greeted stream start per channel in local plugin data. Incoming chat and cooldowns are not saved by this plugin. Delete rows and selections in settings and remove the plugin to delete its records. Removing it does not delete public messages on Twitch.",
+  "permissions": {
+    "follows": true,
+    "chat": true
+  },
+  "settings": [
+    {
+      "key": "channels",
+      "type": "channels",
+      "label": "Channels to chat in",
+      "max": 64,
+      "default": []
+    },
+    {
+      "key": "greetings",
+      "type": "rules",
+      "label": "Live greetings",
+      "hint": "The first greeting for each channel is sent once per new stream, even without an open chat room.",
+      "default": [],
+      "max": 100,
+      "columns": [
+        {
+          "type": "channel",
+          "source": "channels",
+          "key": "channel",
+          "all": true,
+          "unique": true,
+          "label": "Channel"
+        },
+        {
+          "type": "text",
+          "key": "message",
+          "label": "Message",
+          "max": 500
+        }
+      ]
+    },
+    {
+      "key": "replies",
+      "type": "rules",
+      "label": "Keyword replies",
+      "hint": "Matches any part of a message in open rooms, ignoring case. Use {user} for the sender’s display name.",
+      "default": [],
+      "max": 100,
+      "columns": [
+        {
+          "type": "channel",
+          "source": "channels",
+          "key": "channel",
+          "all": true,
+          "label": "Channel"
+        },
+        {
+          "type": "text",
+          "key": "keyword",
+          "label": "Keyword",
+          "max": 100
+        },
+        {
+          "type": "text",
+          "key": "reply",
+          "label": "Reply",
+          "max": 500
+        },
+        {
+          "key": "cooldown",
+          "type": "number",
+          "label": "Cooldown",
+          "default": 60,
+          "min": 10,
+          "max": 86400,
+          "unit": "s"
+        }
+      ]
+    }
+  ]
+}

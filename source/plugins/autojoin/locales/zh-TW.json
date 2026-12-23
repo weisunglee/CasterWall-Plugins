@@ -1,0 +1,11 @@
+{
+  "Live since {a}": "{a} 開台",
+  "Auto join live follows": "追隨開台自動加入",
+  "Joining starts playback and uses network bandwidth. Manual channels and locked slots stay in place. Automatic changes pause during Patrol.": "加入後會開始播放並使用網路流量。手動加入的頻道與鎖定的直播格會保留。巡邏期間暫停自動變更。",
+  "No channels added yet.": "尚未加入頻道。",
+  "Channels": "頻道",
+  "Remove when offline": "下播後移除",
+  "Adds selected followed channels when they go live. Choose whether to remove them when they go offline.": "指定的追隨頻道開台時加入直播牆，可選擇下播時是否移除。",
+  "Receives live updates and wall positions from CasterWall. Sends wall commands to CasterWall, which plays streams from Twitch. The plugin makes no external requests. Settings store selected channels and removal preference. Local plugin data stores the channels it placed, their names, positions and stream start times. It also remembers closed channel logins and their stream start times across restarts and sign-ins. Remove the plugin to delete this data. Clear selections in Settings or use Clear local data to erase settings.": "從 CasterWall 取得開台資訊與直播格位置，並傳送直播牆指令給 CasterWall，由程式播放 Twitch 直播。外掛不直接連線到外部。設定儲存指定頻道與移除偏好。外掛資料在本機儲存已加入的頻道、顯示名稱、位置與開台時間。關閉的頻道帳號及該場開台時間也會保留，重新啟動或登入後仍有效。移除外掛可刪除這些資料。可在設定取消選取，或清除本機資料以刪除設定。",
+  "Added by this plugin · {a}": "目前由外掛加入 · {a}"
+}
