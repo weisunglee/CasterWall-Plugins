@@ -8,7 +8,7 @@ English · [繁體中文](README.zh-TW.md)
 
 ## Download plugins
 
-In CasterWall 0.7.2 or later, open **Settings → Plugins** to install or update from the [signed catalog](plugins-v2.json). For manual installation, download a file below, choose **Add plugin**, review its permissions and restart CasterWall.
+Open **Settings → Plugins** to install or update from the [signed catalog](plugins-v2.json). For manual installation, download a file below, choose **Add plugin**, review its permissions, and confirm. Restart CasterWall if the plugin shows **Applies after restart**.
 
 | Plugin | Download |
 | --- | --- |
