@@ -1,4 +1,24 @@
-# CasterWall-Plugins
+<p align="center"><img src=".github/assets/casterwall-icon.png" width="128" alt="CasterWall"></p>
+
+<h1 align="center">CasterWall Plugins</h1>
+
+English · [繁體中文](README.zh-TW.md)
+
+[Download CasterWall](https://github.com/weisunglee/CasterWall-Releases/releases/latest) · [App source](https://github.com/weisunglee/CasterWall-Releases/tree/main/source) · [Website](https://casterwall.hannya.studio/en)
+
+## Download plugins
+
+In CasterWall 0.7.2 or later, open **Settings → Plugins** to install or update from the [signed catalog](plugins-v2.json). For manual installation, download a file below, choose **Add plugin**, review its permissions and restart CasterWall.
+
+| Plugin | Download |
+| --- | --- |
+| Ad filter | [adfilter-1.0.3.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-adfilter-1.0.3/adfilter-1.0.3.cwplugin) |
+| Auto chat | [autochat-1.0.1.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-autochat-1.0.1/autochat-1.0.1.cwplugin) |
+| Auto join live follows | [autojoin-1.1.0.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-autojoin-1.1.0/autojoin-1.1.0.cwplugin) |
+| Channel points | [points-1.0.6.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-points-1.0.6/points-1.0.6.cwplugin) |
+| Streamer.bot rewards | [streamerbot-1.0.6.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-streamerbot-1.0.6/streamerbot-1.0.6.cwplugin) |
+
+Each [release](https://github.com/weisunglee/CasterWall-Plugins/releases) has a `plugin-<id>-<version>` tag. The [source tree](source/) may include newer work. Some plugins are distributed only as binaries.
 
 ## Build from source
 
@@ -18,3 +38,5 @@ done
 ## License
 
 The plugin source and SDK use the [MIT License](LICENSE). Copyright (c) 2026 HannyaStudio.
+
+The CasterWall name and icon are subject to the [branding terms](https://github.com/weisunglee/CasterWall-Releases/blob/main/TRADEMARKS.md).

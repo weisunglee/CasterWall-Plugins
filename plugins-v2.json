@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "sequence": 4,
+  "issued": 1798019500,
+  "plugins": [
+    {
+      "id": "adfilter",
+      "version": "1.0.3",
+      "requires": "0.6.0",
+      "name": {
+        "en": "Ad filter",
+        "zh-TW": "廣告過濾"
+      },
+      "summary": {
+        "en": "Looks for a playlist without ads for the built-in player and removes ad segments when it finds none.",
+        "zh-TW": "替內建播放器尋找沒有廣告的播放清單，找不到時移除廣告片段。"
+      },
+      "url": "https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-adfilter-1.0.3/adfilter-1.0.3.cwplugin",
+      "size": 114242,
+      "sha256": "d0d6b717ec1cc6757ca7f762bebaedc48183d55f24e5f3a14bea606a21830d05"
+    },
+    {
+      "id": "autochat",
+      "version": "1.0.1",
+      "requires": "0.6.16",
+      "name": {
+        "en": "Auto chat",
+        "zh-TW": "自動發話"
+      },
+      "summary": {
+        "en": "Greets selected channels when they go live and replies to keywords in their open chat rooms. Set a cooldown for each reply.",
+        "zh-TW": "指定頻道開台時自動打招呼，並在開啟的聊天室回覆關鍵字。每條回覆可設定冷卻時間。"
+      },
+      "url": "https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-autochat-1.0.1/autochat-1.0.1.cwplugin",
+      "size": 146818,
+      "sha256": "81ac59ce6f19299480e4df9efa28eeedb27956f733e8e5abced856e509135750"
+    },
+    {
+      "id": "autojoin",
+      "version": "1.1.0",
+      "requires": "0.6.15",
+      "name": {
+        "en": "Auto join live follows",
+        "zh-TW": "追隨開台自動加入"
+      },
+      "summary": {
+        "en": "Adds selected followed channels when they go live. Choose whether to remove them when they go offline.",
+        "zh-TW": "指定的追隨頻道開台時加入直播牆，可選擇下播時是否移除。"
+      },
+      "url": "https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-autojoin-1.1.0/autojoin-1.1.0.cwplugin",
+      "size": 153265,
+      "sha256": "0d37eb9cad6a9ba0b284564f5461b5b005ade9d61efefa1f4d51b51733b32a3a"
+    },
+    {
+      "id": "points",
+      "version": "1.0.6",
+      "requires": "0.6.0",
+      "name": {
+        "en": "Channel points",
+        "zh-TW": "忠誠點數"
+      },
+      "summary": {
+        "en": "Fixed mode checks rewards on the visible wall and accrues for up to two channels you pick. Rotation automatically accrues and claims for up to two playing channels at a time.",
+        "zh-TW": "固定模式會檢查目前畫面上播放中頻道的獎勵，並為你指定的最多兩個頻道累積。輪流模式會自動為播放中的頻道累積並領取獎勵，同時最多兩個頻道。"
+      },
+      "url": "https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-points-1.0.6/points-1.0.6.cwplugin",
+      "size": 442454,
+      "sha256": "7cb157074139a7dfb49ff64017a2708b70f4d30fe5748b6295e58847bdf5a4cb"
+    },
+    {
+      "id": "streamerbot",
+      "version": "1.0.6",
+      "requires": "0.7.0",
+      "name": {
+        "en": "Streamer.bot rewards",
+        "zh-TW": "Streamer.bot 忠誠點數兌換"
+      },
+      "summary": {
+        "en": "Lets viewers control the stream wall by redeeming Twitch channel points. It reads the redemptions from the Streamer.bot WebSocket Server on this computer.",
+        "zh-TW": "讓觀眾兌換 Twitch 忠誠點數來操作直播牆。兌換事件來自這台電腦上的 Streamer.bot WebSocket Server。"
+      },
+      "url": "https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-streamerbot-1.0.6/streamerbot-1.0.6.cwplugin",
+      "size": 172597,
+      "sha256": "308aac20b4a48d1bd51680097e96d214afa4e4862de19a61ae6c7d164414e26b"
+    }
+  ]
+}
