@@ -12,11 +12,11 @@
 
 | 外掛 | 下載 |
 | --- | --- |
-| 廣告過濾 | [adfilter-1.0.3.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-adfilter-1.0.3/adfilter-1.0.3.cwplugin) |
-| 自動發話 | [autochat-1.0.1.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-autochat-1.0.1/autochat-1.0.1.cwplugin) |
-| 追隨開台自動加入 | [autojoin-1.1.0.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-autojoin-1.1.0/autojoin-1.1.0.cwplugin) |
-| 忠誠點數 | [points-1.0.6.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-points-1.0.6/points-1.0.6.cwplugin) |
-| Streamer.bot 忠誠點數兌換 | [streamerbot-1.0.6.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-streamerbot-1.0.6/streamerbot-1.0.6.cwplugin) |
+| 廣告過濾 | [adfilter-1.0.4.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-adfilter-1.0.4/adfilter-1.0.4.cwplugin) |
+| 自動發話 | [autochat-1.0.2.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-autochat-1.0.2/autochat-1.0.2.cwplugin) |
+| 追隨開台自動加入 | [autojoin-1.1.1.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-autojoin-1.1.1/autojoin-1.1.1.cwplugin) |
+| 忠誠點數 | [points-1.0.7.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-points-1.0.7/points-1.0.7.cwplugin) |
+| Streamer.bot 忠誠點數兌換 | [streamerbot-1.0.7.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-streamerbot-1.0.7/streamerbot-1.0.7.cwplugin) |
 
 每個[發布版本](https://github.com/weisunglee/CasterWall-Plugins/releases)都有獨立的 `plugin-<id>-<version>` 標籤。[原始碼](source/)可能包含較新的開發內容。
 

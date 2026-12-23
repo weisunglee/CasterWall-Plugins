@@ -12,11 +12,11 @@ Open **Settings → Plugins** to install or update from the [signed catalog](plu
 
 | Plugin | Download |
 | --- | --- |
-| Ad filter | [adfilter-1.0.3.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-adfilter-1.0.3/adfilter-1.0.3.cwplugin) |
-| Auto chat | [autochat-1.0.1.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-autochat-1.0.1/autochat-1.0.1.cwplugin) |
-| Auto join live follows | [autojoin-1.1.0.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-autojoin-1.1.0/autojoin-1.1.0.cwplugin) |
-| Channel points | [points-1.0.6.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-points-1.0.6/points-1.0.6.cwplugin) |
-| Streamer.bot rewards | [streamerbot-1.0.6.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-streamerbot-1.0.6/streamerbot-1.0.6.cwplugin) |
+| Ad filter | [adfilter-1.0.4.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-adfilter-1.0.4/adfilter-1.0.4.cwplugin) |
+| Auto chat | [autochat-1.0.2.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-autochat-1.0.2/autochat-1.0.2.cwplugin) |
+| Auto join live follows | [autojoin-1.1.1.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-autojoin-1.1.1/autojoin-1.1.1.cwplugin) |
+| Channel points | [points-1.0.7.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-points-1.0.7/points-1.0.7.cwplugin) |
+| Streamer.bot rewards | [streamerbot-1.0.7.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-streamerbot-1.0.7/streamerbot-1.0.7.cwplugin) |
 
 Each [release](https://github.com/weisunglee/CasterWall-Plugins/releases) has a `plugin-<id>-<version>` tag. The [source tree](source/) may include newer work.
 

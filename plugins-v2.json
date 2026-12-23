@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "sequence": 4,
-  "issued": 1798019500,
+  "sequence": 5,
+  "issued": 1798044624,
   "plugins": [
     {
       "id": "adfilter",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "requires": "0.6.0",
       "name": {
         "en": "Ad filter",
@@ -15,13 +15,13 @@
         "en": "Looks for a playlist without ads for the built-in player and removes ad segments when it finds none.",
         "zh-TW": "替內建播放器尋找沒有廣告的播放清單，找不到時移除廣告片段。"
       },
-      "url": "https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-adfilter-1.0.3/adfilter-1.0.3.cwplugin",
-      "size": 114242,
-      "sha256": "d0d6b717ec1cc6757ca7f762bebaedc48183d55f24e5f3a14bea606a21830d05"
+      "url": "https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-adfilter-1.0.4/adfilter-1.0.4.cwplugin",
+      "size": 114131,
+      "sha256": "f616b5b13840bbe7af37cc3380f0c3ac601b9186a177c2922b99b9efe064f928"
     },
     {
       "id": "autochat",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "requires": "0.6.16",
       "name": {
         "en": "Auto chat",
@@ -31,13 +31,13 @@
         "en": "Greets selected channels when they go live and replies to keywords in their open chat rooms. Set a cooldown for each reply.",
         "zh-TW": "指定頻道開台時自動打招呼，並在開啟的聊天室回覆關鍵字。每條回覆可設定冷卻時間。"
       },
-      "url": "https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-autochat-1.0.1/autochat-1.0.1.cwplugin",
-      "size": 146818,
-      "sha256": "81ac59ce6f19299480e4df9efa28eeedb27956f733e8e5abced856e509135750"
+      "url": "https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-autochat-1.0.2/autochat-1.0.2.cwplugin",
+      "size": 146690,
+      "sha256": "748d1a9dce378440cbde6c45f823c9be84dd2a690f9b85900b4e7684cb930412"
     },
     {
       "id": "autojoin",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "requires": "0.6.15",
       "name": {
         "en": "Auto join live follows",
@@ -47,13 +47,13 @@
         "en": "Adds selected followed channels when they go live. Choose whether to remove them when they go offline.",
         "zh-TW": "指定的追隨頻道開台時加入直播牆，可選擇下播時是否移除。"
       },
-      "url": "https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-autojoin-1.1.0/autojoin-1.1.0.cwplugin",
-      "size": 153265,
-      "sha256": "0d37eb9cad6a9ba0b284564f5461b5b005ade9d61efefa1f4d51b51733b32a3a"
+      "url": "https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-autojoin-1.1.1/autojoin-1.1.1.cwplugin",
+      "size": 153121,
+      "sha256": "d1e7a38eb74ca2e74377e3b82b1628301897cff78e436d0c972f8e2e5479aa92"
     },
     {
       "id": "points",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "requires": "0.6.0",
       "name": {
         "en": "Channel points",
@@ -63,13 +63,13 @@
         "en": "Fixed mode checks rewards on the visible wall and accrues for up to two channels you pick. Rotation automatically accrues and claims for up to two playing channels at a time.",
         "zh-TW": "固定模式會檢查目前畫面上播放中頻道的獎勵，並為你指定的最多兩個頻道累積。輪流模式會自動為播放中的頻道累積並領取獎勵，同時最多兩個頻道。"
       },
-      "url": "https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-points-1.0.6/points-1.0.6.cwplugin",
-      "size": 442454,
-      "sha256": "7cb157074139a7dfb49ff64017a2708b70f4d30fe5748b6295e58847bdf5a4cb"
+      "url": "https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-points-1.0.7/points-1.0.7.cwplugin",
+      "size": 442078,
+      "sha256": "91c6dc4fdcbd9cc487e576f33f8d56e60b59a7651b3b2a991cea9af9dfaab506"
     },
     {
       "id": "streamerbot",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "requires": "0.7.0",
       "name": {
         "en": "Streamer.bot rewards",
@@ -79,9 +79,9 @@
         "en": "Lets viewers control the stream wall by redeeming Twitch channel points. It reads the redemptions from the Streamer.bot WebSocket Server on this computer.",
         "zh-TW": "讓觀眾兌換 Twitch 忠誠點數來操作直播牆。兌換事件來自這台電腦上的 Streamer.bot WebSocket Server。"
       },
-      "url": "https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-streamerbot-1.0.6/streamerbot-1.0.6.cwplugin",
-      "size": 172597,
-      "sha256": "308aac20b4a48d1bd51680097e96d214afa4e4862de19a61ae6c7d164414e26b"
+      "url": "https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-streamerbot-1.0.7/streamerbot-1.0.7.cwplugin",
+      "size": 172467,
+      "sha256": "915f6a9b5371ec65f58826090e4fae95950c1af0b980512c4362a5171cc76db2"
     }
   ]
 }
