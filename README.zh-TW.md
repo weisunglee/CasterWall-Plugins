@@ -18,11 +18,11 @@
 | 忠誠點數 | [points-1.0.6.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-points-1.0.6/points-1.0.6.cwplugin) |
 | Streamer.bot 忠誠點數兌換 | [streamerbot-1.0.6.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-streamerbot-1.0.6/streamerbot-1.0.6.cwplugin) |
 
-每個[發布版本](https://github.com/weisunglee/CasterWall-Plugins/releases)都有獨立的 `plugin-<id>-<version>` 標籤。[原始碼](source/)可能包含較新的開發內容。部分外掛只提供二進位檔。
+每個[發布版本](https://github.com/weisunglee/CasterWall-Plugins/releases)都有獨立的 `plugin-<id>-<version>` 標籤。[原始碼](source/)可能包含較新的開發內容。
 
 ## 從原始碼建置
 
-安裝 Node.js 24 以上版本與穩定版 Rust，從儲存庫根目錄執行以下命令。
+安裝 Python 3.9 以上版本、Node.js 24 以上版本與穩定版 Rust，從儲存庫根目錄執行以下命令。
 
 ```sh
 rustup target add wasm32-unknown-unknown
@@ -30,7 +30,7 @@ cd source
 set -e
 for dir in plugins/*; do
   id=${dir##*/}
-  cargo build --locked --release --target wasm32-unknown-unknown --manifest-path "$dir/Cargo.toml" --target-dir target
+  python3 scripts/build_release.py cargo build --locked --release --target wasm32-unknown-unknown --manifest-path "$dir/Cargo.toml" --target-dir target
   node scripts/pack-plugin.mjs "$dir" "target/wasm32-unknown-unknown/release/$id.wasm" "$id.cwplugin"
 done
 ```

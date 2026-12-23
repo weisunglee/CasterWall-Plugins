@@ -1,0 +1,15 @@
+{
+  "Ad filter": "廣告過濾",
+  "Looks for a playlist without ads for the built-in player and removes ad segments when it finds none.": "替內建播放器尋找沒有廣告的播放清單，找不到時移除廣告片段。",
+  "Experimental. The built-in player uses Twitch playback interfaces that Twitch does not document for third parties, and this plugin removes ad segments from its playlists. Twitch has not authorized this use. Read the Twitch Developer Services Agreement and the Twitch Terms of Service and decide for yourself whether to use it. Twitch can change or block these interfaces at any time and can restrict an app or an account that uses them.": "實驗性功能。內建播放器使用 Twitch 未對第三方公開文件的播放介面，這個外掛會從它的播放清單移除廣告片段。Twitch 沒有授權這種用法。請閱讀 Twitch Developer Services Agreement 與 Twitch Terms of Service，自行決定是否使用。Twitch 可以隨時變更或封鎖這些介面，也可以限制使用它們的程式或帳號。",
+  "This plugin sees the playlists that the built-in player receives from Twitch and answers which source to use and which lines to remove. It makes no network connections of its own. CasterWall still fetches the playlists and segments from Twitch anonymously, as it does without the plugin, and requests another source of the same stream when the plugin asks for one. The plugin stores only the Filter ads setting on this device and sends no data to anyone else.": "這個外掛會看到內建播放器從 Twitch 收到的播放清單，並回覆要用哪個來源、要移除哪些行。它自己不建立任何網路連線。播放清單與片段仍由 CasterWall 以匿名方式向 Twitch 取得，和沒有這個外掛時相同，外掛要求換來源時，CasterWall 會向 Twitch 請求同一場直播的另一個來源。外掛只在這台裝置上保存「過濾廣告」設定，不會把資料傳給其他人。",
+  "Filter ads": "過濾廣告",
+  "Filtering ads": "過濾廣告中",
+  "Off": "已關閉",
+  "Ad filter · source {a}/{b}": "廣告過濾 · 來源 {a}/{b}",
+  "Ads {a} · handled {b} · source switches {c} · removed {d}": "廣告 {a} · 處理 {b} · 換源 {c} · 移除 {d}",
+  "yes": "有",
+  "no": "無",
+  "Playlist with ads {a} · last ad {b}": "含廣告清單 {a} · 上次廣告 {b}",
+  "{a}s ago": "{a}s 前"
+}

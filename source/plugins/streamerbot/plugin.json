@@ -3,7 +3,7 @@
   "id": "streamerbot",
   "name": "Streamer.bot rewards",
   "author": "Hannya Studio",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "requires": "0.7.0",
   "description": "Lets viewers control the stream wall by redeeming Twitch channel points. It reads the redemptions from the Streamer.bot WebSocket Server on this computer.",
   "privacy": "This plugin connects only to the Streamer.bot WebSocket Server on this computer, at 127.0.0.1 and the port you set. Streamer.bot sends it the channel-point redemptions of the broadcaster's account, each with the reward title, the viewer who redeemed it and the text they entered. The plugin uses the reward title and the entered text to send a command to the stream wall and keeps nothing from the event. A channel that a viewer adds stays on the stream wall and is saved with the wall by CasterWall. The plugin also checks whether Streamer.bot is connected to Twitch and discards the account details returned with that check.\nThe port, the password and the reward titles are stored on this device. The password is stored in plain text and is used only to authenticate to Streamer.bot. A settings ZIP carries only the reward titles you changed. The plugin sends nothing to the internet.",

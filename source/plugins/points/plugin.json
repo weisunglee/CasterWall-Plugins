@@ -3,7 +3,7 @@
   "id": "points",
   "name": "Channel points",
   "author": "Hannya Studio",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "requires": "0.6.0",
   "description": "Fixed mode checks rewards on the visible wall and accrues for up to two channels you pick. Rotation automatically accrues and claims for up to two playing channels at a time.",
   "notice": "Experimental. This plugin uses Twitch interfaces that Twitch does not document for third parties, and it acts under the Twitch account you link. Twitch has not authorized this use. Read the Twitch Developer Services Agreement and the Twitch Terms of Service and decide for yourself whether to use it. Twitch can change or block these interfaces at any time and can restrict an app or an account that uses them, so the account you link carries the risk.",

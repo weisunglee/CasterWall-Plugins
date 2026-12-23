@@ -18,11 +18,11 @@ Open **Settings → Plugins** to install or update from the [signed catalog](plu
 | Channel points | [points-1.0.6.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-points-1.0.6/points-1.0.6.cwplugin) |
 | Streamer.bot rewards | [streamerbot-1.0.6.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-streamerbot-1.0.6/streamerbot-1.0.6.cwplugin) |
 
-Each [release](https://github.com/weisunglee/CasterWall-Plugins/releases) has a `plugin-<id>-<version>` tag. The [source tree](source/) may include newer work. Some plugins are distributed only as binaries.
+Each [release](https://github.com/weisunglee/CasterWall-Plugins/releases) has a `plugin-<id>-<version>` tag. The [source tree](source/) may include newer work.
 
 ## Build from source
 
-Install Node.js 24 or later and stable Rust. From the repository root, run
+Install Python 3.9 or later, Node.js 24 or later, and stable Rust. From the repository root, run
 
 ```sh
 rustup target add wasm32-unknown-unknown
@@ -30,7 +30,7 @@ cd source
 set -e
 for dir in plugins/*; do
   id=${dir##*/}
-  cargo build --locked --release --target wasm32-unknown-unknown --manifest-path "$dir/Cargo.toml" --target-dir target
+  python3 scripts/build_release.py cargo build --locked --release --target wasm32-unknown-unknown --manifest-path "$dir/Cargo.toml" --target-dir target
   node scripts/pack-plugin.mjs "$dir" "target/wasm32-unknown-unknown/release/$id.wasm" "$id.cwplugin"
 done
 ```

@@ -1,0 +1,15 @@
+{
+  "format": 2,
+  "id": "adfilter",
+  "name": "Ad filter",
+  "author": "Hannya Studio",
+  "version": "1.0.4",
+  "requires": "0.6.0",
+  "description": "Looks for a playlist without ads for the built-in player and removes ad segments when it finds none.",
+  "notice": "Experimental. The built-in player uses Twitch playback interfaces that Twitch does not document for third parties, and this plugin removes ad segments from its playlists. Twitch has not authorized this use. Read the Twitch Developer Services Agreement and the Twitch Terms of Service and decide for yourself whether to use it. Twitch can change or block these interfaces at any time and can restrict an app or an account that uses them.",
+  "privacy": "This plugin sees the playlists that the built-in player receives from Twitch and answers which source to use and which lines to remove. It makes no network connections of its own. CasterWall still fetches the playlists and segments from Twitch anonymously, as it does without the plugin, and requests another source of the same stream when the plugin asks for one. The plugin stores only the Filter ads setting on this device and sends no data to anyone else.",
+  "permissions": { "playlists": true },
+  "settings": [
+    { "key": "enabled", "label": "Filter ads", "type": "toggle", "default": true }
+  ]
+}

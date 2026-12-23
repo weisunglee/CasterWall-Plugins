@@ -3,7 +3,7 @@
   "id": "autochat",
   "name": "Auto chat",
   "author": "Hannya Studio",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "requires": "0.6.16",
   "description": "Greets selected channels when they go live and replies to keywords in their open chat rooms. Set a cooldown for each reply.",
   "notice": "Messages are public and sent from your signed-in Twitch account. Follow the Twitch Terms of Service and channel rules. Automatic messages may result in a timeout or ban.",
