@@ -16,7 +16,7 @@ Open **Settings → Plugins** to install or update from the [signed catalog](plu
 | Auto chat | [autochat-1.0.2.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-autochat-1.0.2/autochat-1.0.2.cwplugin) |
 | Auto join live follows | [autojoin-1.1.1.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-autojoin-1.1.1/autojoin-1.1.1.cwplugin) |
 | Channel points | [points-1.0.7.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-points-1.0.7/points-1.0.7.cwplugin) |
-| Streamer.bot rewards | [streamerbot-1.0.7.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-streamerbot-1.0.7/streamerbot-1.0.7.cwplugin) |
+| Streamer.bot rewards | [streamerbot-1.0.8.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-streamerbot-1.0.8/streamerbot-1.0.8.cwplugin) |
 
 Streamers and viewers: see the [guide to the Streamer.bot rewards](source/plugins/streamerbot/README.md), with an image for your Twitch panel.
 

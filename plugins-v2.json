@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 5,
-  "issued": 1798044624,
+  "sequence": 6,
+  "issued": 1798355703,
   "plugins": [
     {
       "id": "adfilter",
@@ -69,8 +69,8 @@
     },
     {
       "id": "streamerbot",
-      "version": "1.0.7",
-      "requires": "0.7.0",
+      "version": "1.0.8",
+      "requires": "0.7.10",
       "name": {
         "en": "Streamer.bot rewards",
         "zh-TW": "Streamer.bot 忠誠點數兌換"
@@ -79,9 +79,9 @@
         "en": "Lets viewers control the stream wall by redeeming Twitch channel points. It reads the redemptions from the Streamer.bot WebSocket Server on this computer.",
         "zh-TW": "讓觀眾兌換 Twitch 忠誠點數來操作直播牆。兌換事件來自這台電腦上的 Streamer.bot WebSocket Server。"
       },
-      "url": "https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-streamerbot-1.0.7/streamerbot-1.0.7.cwplugin",
-      "size": 172467,
-      "sha256": "915f6a9b5371ec65f58826090e4fae95950c1af0b980512c4362a5171cc76db2"
+      "url": "https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-streamerbot-1.0.8/streamerbot-1.0.8.cwplugin",
+      "size": 175083,
+      "sha256": "80501a640c3d59aa1902bcb44bcc465d4590d3f6e6c0456049b178745d52ddc4"
     }
   ]
 }
