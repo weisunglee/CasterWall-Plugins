@@ -6,12 +6,13 @@ use casterwall_plugin::{
 use sha2::{Digest, Sha256};
 
 const CATALOGS: [(&str, &str); 1] = [("zh-TW", include_str!("../locales/zh-TW.json"))];
-const REWARDS: [(&str, &str); 9] = [
+const REWARDS: [(&str, &str); 10] = [
     ("slots", "Show slot numbers"),
     ("unzoom", "Restore layout"),
     ("add", "Add channel"),
     ("remove", "Remove stream"),
     ("zoom", "Enlarge slot"),
+    ("larger", "Larger slot"),
     ("swap", "Swap slots"),
     ("layout", "Switch layout"),
     ("volume", "Set volume"),
@@ -31,7 +32,8 @@ enum Signal {
     Layout { number: u8 },
     Volume { slot: u16, percent: u8 },
     Zoom { slot: u16 },
-    Unzoom,
+    Larger { slot: u16 },
+    Restore,
     Focus { slot: u16 },
     Swap { from: u16, to: u16 },
 }
@@ -47,8 +49,9 @@ impl Signal {
             Self::Volume { slot, percent } => {
                 json!({"kind":"volume","slot":slot,"percent":percent})
             }
-            Self::Zoom { slot } => json!({"kind":"zoom","slot":slot}),
-            Self::Unzoom => json!({"kind":"unzoom"}),
+            Self::Zoom { slot } => json!({"kind":"zoom","slot":slot,"fill":true}),
+            Self::Larger { slot } => json!({"kind":"larger","slot":slot}),
+            Self::Restore => json!({"kind":"restore"}),
             Self::Focus { slot } => json!({"kind":"focus","slot":slot}),
             Self::Swap { from, to } => json!({"kind":"swap","from":from,"to":to}),
         })
@@ -64,28 +67,27 @@ impl Rewards {
             .iter()
             .filter_map(|(_, text)| text.parse().ok())
             .collect();
-        Self(
-            REWARDS
+        let mut custom = Vec::new();
+        let mut built_in = Vec::new();
+        for (key, source) in REWARDS {
+            let name = values[key].as_str().unwrap_or(source).trim().to_lowercase();
+            if name.is_empty() {
+                continue;
+            }
+            let names: Vec<String> = catalogs
                 .iter()
-                .map(|(key, source)| {
-                    let name = values[*key]
-                        .as_str()
-                        .unwrap_or(source)
-                        .trim()
-                        .to_lowercase();
-                    let mut names: Vec<String> = catalogs
-                        .iter()
-                        .filter_map(|catalog| catalog[*source].as_str())
-                        .chain([*source])
-                        .map(|title| title.trim().to_lowercase())
-                        .collect();
-                    if !names.contains(&name) {
-                        names = Vec::from_iter((!name.is_empty()).then_some(name));
-                    }
-                    (*key, names)
-                })
-                .collect(),
-        )
+                .filter_map(|catalog| catalog[source].as_str())
+                .chain([source])
+                .map(|title| title.trim().to_lowercase())
+                .collect();
+            if names.contains(&name) {
+                built_in.push((key, names));
+            } else {
+                custom.push((key, vec![name]));
+            }
+        }
+        custom.extend(built_in);
+        Self(custom)
     }
 
     fn find(&self, title: &str) -> Option<&'static str> {
@@ -136,7 +138,7 @@ fn parse(reward: &str, input: &str) -> Option<Signal> {
     let words = input.split_whitespace().collect::<Vec<_>>();
     match (reward, words.as_slice()) {
         ("slots", _) => Some(Signal::Slots),
-        ("unzoom", _) => Some(Signal::Unzoom),
+        ("unzoom", _) => Some(Signal::Restore),
         ("add", [name]) => Some(Signal::Add {
             login: login(name)?,
             slot: None,
@@ -149,6 +151,9 @@ fn parse(reward: &str, input: &str) -> Option<Signal> {
             slot: number(slot, 1..=SLOTS)?,
         }),
         ("zoom", [slot]) => Some(Signal::Zoom {
+            slot: number(slot, 1..=SLOTS)?,
+        }),
+        ("larger", [slot]) if !slot.starts_with('+') => Some(Signal::Larger {
             slot: number(slot, 1..=SLOTS)?,
         }),
         ("swap", [from, to]) => {
@@ -586,6 +591,11 @@ impl Bot {
         if let Some(command) = signal.command() {
             if let Err(error) = wall(&command) {
                 let (message, explanation) = match error.as_str() {
+                    "locked" if command["kind"] == "layout" => (
+                        "WARN wall command rejected",
+                        words.tr("the layout is locked"),
+                    ),
+                    "full" => ("WARN wall command rejected", words.tr("the wall is full")),
                     "locked" => (
                         "WARN wall command rejected: locked slot",
                         words.tr("a slot is locked"),

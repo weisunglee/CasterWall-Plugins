@@ -18,6 +18,8 @@ Open **Settings → Plugins** to install or update from the [signed catalog](plu
 | Channel points | [points-1.0.7.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-points-1.0.7/points-1.0.7.cwplugin) |
 | Streamer.bot rewards | [streamerbot-1.0.7.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-streamerbot-1.0.7/streamerbot-1.0.7.cwplugin) |
 
+Streamers and viewers: see the [guide to the Streamer.bot rewards](source/plugins/streamerbot/README.md), with an image for your Twitch panel.
+
 Each [release](https://github.com/weisunglee/CasterWall-Plugins/releases) has a `plugin-<id>-<version>` tag. The [source tree](source/) may include newer work.
 
 ## Build from source

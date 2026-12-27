@@ -18,6 +18,8 @@
 | 忠誠點數 | [points-1.0.7.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-points-1.0.7/points-1.0.7.cwplugin) |
 | Streamer.bot 忠誠點數兌換 | [streamerbot-1.0.7.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-streamerbot-1.0.7/streamerbot-1.0.7.cwplugin) |
 
+台主和觀眾請看 [Streamer.bot 忠誠點數兌換說明](source/plugins/streamerbot/README.zh-TW.md)，內附可放在 Twitch 資訊介面的圖片。
+
 每個[發布版本](https://github.com/weisunglee/CasterWall-Plugins/releases)都有獨立的 `plugin-<id>-<version>` 標籤。[原始碼](source/)可能包含較新的開發內容。
 
 ## 從原始碼建置
