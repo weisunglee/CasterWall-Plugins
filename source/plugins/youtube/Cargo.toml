@@ -1,0 +1,19 @@
+[package]
+license = "MIT"
+name = "youtube"
+version = "0.1.7"
+edition = "2021"
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+casterwall-plugin = { path = "../../plugin-sdk" }
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
