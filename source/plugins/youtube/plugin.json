@@ -1,12 +1,12 @@
 {
   "format": 2,
   "id": "youtube",
-  "version": "0.1.8",
-  "requires": "0.7.12",
+  "version": "0.1.9",
+  "requires": "0.7.14",
   "name": "YouTube player",
   "author": "Hannya Studio",
-  "description": "Paste or drop a YouTube video or live link on an empty slot. Click Play in the player. Use its volume controls or Mute all on the wall.",
-  "notice": "YouTube Terms of Service (https://www.youtube.com/t/terms), API Services Terms and Developer Policies (https://developers.google.com/youtube/terms/api-services-terms-of-service) apply. Review them and Google's privacy policy (https://policies.google.com/privacy) before use. Some videos cannot be embedded.",
+  "description": "Open YouTube videos and live streams from chat, or paste or drop a link on an empty slot. One visible player can start automatically.",
+  "notice": "YouTube Terms of Service (https://www.youtube.com/t/terms), API Services Terms and Developer Policies (https://developers.google.com/youtube/terms/api-services-terms-of-service) apply. Review them and Google’s privacy policy (https://policies.google.com/privacy). Playback may start as soon as the player is visible. Some videos cannot be embedded.",
   "privacy": "Opening a visible player contacts YouTube and Google even before Play. They receive the video ID, start time, IP address, browser details and referring origin, and may use cookies and collect playback activity. Video IDs, start times and slot positions are stored locally. Close a slot or remove the plugin to delete them. No Twitch account access. Windows may check addresses with Microsoft SmartScreen. On Mac a confirmed video link opens in your browser.",
   "permissions": {
     "frame": {
@@ -30,7 +30,8 @@
       "adapter": {
         "api":"enablejsapi","origin":"origin","start":"start",
         "callback":"onYouTubeIframeAPIReady","namespace":"YT","player":"Player",
-        "state":"onStateChange","ready":"onReady","error":"onError","mute":"mute","muted":"isMuted","volume":"getVolume","gain":"setVolume","unmute":"unMute"
+        "state":"onStateChange","ready":"onReady","error":"onError","mute":"mute","muted":"isMuted","volume":"getVolume","gain":"setVolume","unmute":"unMute",
+        "autoplay":{"blocked":"onAutoplayBlocked"}
       }
     }
   }
