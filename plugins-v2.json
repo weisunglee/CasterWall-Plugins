@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 8,
-  "issued": 1798524926,
+  "sequence": 9,
+  "issued": 1798534686,
   "plugins": [
     {
       "id": "adfilter",
@@ -85,19 +85,19 @@
     },
     {
       "id": "youtube",
-      "version": "0.1.8",
-      "requires": "0.7.12",
+      "version": "0.1.9",
+      "requires": "0.7.14",
       "name": {
         "en": "YouTube player",
         "zh-TW": "YouTube 播放器"
       },
       "summary": {
-        "en": "Paste or drop a YouTube video or live link on an empty slot. Click Play in the player. Use its volume controls or Mute all on the wall.",
-        "zh-TW": "在空格貼上或拖入 YouTube 影片或直播連結，再按播放器的播放鍵。可使用播放器的音量控制或直播牆的全部靜音。"
+        "en": "Open YouTube videos and live streams from chat, or paste or drop a link on an empty slot. One visible player can start automatically.",
+        "zh-TW": "可從聊天室開啟 YouTube 影片和直播，或將連結貼上、拖入空白直播格。一次可自動播放一個顯示中的播放器。"
       },
-      "url": "https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-youtube-0.1.8/youtube-0.1.8.cwplugin",
-      "size": 87074,
-      "sha256": "b7dfc62fcf21fc40ebb7e658ba0b2307c56a647d9af04d608c4d0796e40928bb"
+      "url": "https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-youtube-0.1.9/youtube-0.1.9.cwplugin",
+      "size": 87234,
+      "sha256": "ea5218a10b01cd568377957033be0631142771b8158ffd8afbf4bedb0ebb187e"
     }
   ]
 }
