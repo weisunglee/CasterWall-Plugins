@@ -17,6 +17,7 @@
 | 追隨開台自動加入 | [autojoin-1.1.1.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-autojoin-1.1.1/autojoin-1.1.1.cwplugin) |
 | 忠誠點數 | [points-1.0.7.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-points-1.0.7/points-1.0.7.cwplugin) |
 | Streamer.bot 忠誠點數兌換 | [streamerbot-1.0.8.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-streamerbot-1.0.8/streamerbot-1.0.8.cwplugin) |
+| YouTube 播放器 | [youtube-0.1.7.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-youtube-0.1.7/youtube-0.1.7.cwplugin) |
 
 台主和觀眾請看 [Streamer.bot 忠誠點數兌換說明](source/plugins/streamerbot/README.zh-TW.md)，內附可放在 Twitch 資訊介面的圖片。
 

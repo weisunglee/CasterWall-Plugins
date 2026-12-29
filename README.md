@@ -17,6 +17,7 @@ Open **Settings → Plugins** to install or update from the [signed catalog](plu
 | Auto join live follows | [autojoin-1.1.1.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-autojoin-1.1.1/autojoin-1.1.1.cwplugin) |
 | Channel points | [points-1.0.7.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-points-1.0.7/points-1.0.7.cwplugin) |
 | Streamer.bot rewards | [streamerbot-1.0.8.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-streamerbot-1.0.8/streamerbot-1.0.8.cwplugin) |
+| YouTube player | [youtube-0.1.7.cwplugin](https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-youtube-0.1.7/youtube-0.1.7.cwplugin) |
 
 Streamers and viewers: see the [guide to the Streamer.bot rewards](source/plugins/streamerbot/README.md), with an image for your Twitch panel.
 

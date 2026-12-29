@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 6,
-  "issued": 1798355703,
+  "sequence": 7,
+  "issued": 1798513124,
   "plugins": [
     {
       "id": "adfilter",
@@ -82,6 +82,22 @@
       "url": "https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-streamerbot-1.0.8/streamerbot-1.0.8.cwplugin",
       "size": 175083,
       "sha256": "80501a640c3d59aa1902bcb44bcc465d4590d3f6e6c0456049b178745d52ddc4"
+    },
+    {
+      "id": "youtube",
+      "version": "0.1.7",
+      "requires": "0.7.12",
+      "name": {
+        "en": "YouTube player",
+        "zh-TW": "YouTube 播放器"
+      },
+      "summary": {
+        "en": "Paste or drop a YouTube video or live link on an empty slot. Click Play in the player. Use its volume controls or Mute all on the wall.",
+        "zh-TW": "在空格貼上或拖入 YouTube 影片或直播連結，再按播放器的播放鍵。可使用播放器的音量控制或直播牆的全部靜音。"
+      },
+      "url": "https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-youtube-0.1.7/youtube-0.1.7.cwplugin",
+      "size": 87045,
+      "sha256": "061ad4d859d0f830229849408301b1fee946306217333d3ab2b0846149fba90d"
     }
   ]
 }
