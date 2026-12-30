@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 9,
-  "issued": 1798534686,
+  "sequence": 10,
+  "issued": 1798635413,
   "plugins": [
     {
       "id": "adfilter",
@@ -85,19 +85,19 @@
     },
     {
       "id": "youtube",
-      "version": "0.1.9",
+      "version": "0.1.11",
       "requires": "0.7.14",
       "name": {
         "en": "YouTube player",
         "zh-TW": "YouTube 播放器"
       },
       "summary": {
-        "en": "Open YouTube videos and live streams from chat, or paste or drop a link on an empty slot. One visible player can start automatically.",
-        "zh-TW": "可從聊天室開啟 YouTube 影片和直播，或將連結貼上、拖入空白直播格。一次可自動播放一個顯示中的播放器。"
+        "en": "Open YouTube videos and live streams from chat, or paste or drop a link on an empty slot. Visible slots can start automatically. CasterWall 0.7.14 through 0.7.17 starts one automatically at a time.",
+        "zh-TW": "可從聊天室開啟 YouTube 影片和直播，或將連結貼上、拖入空白直播格。顯示中的各格可以自動播放。CasterWall 0.7.14 至 0.7.17 一次只會自動起播一格。"
       },
-      "url": "https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-youtube-0.1.9/youtube-0.1.9.cwplugin",
-      "size": 87234,
-      "sha256": "ea5218a10b01cd568377957033be0631142771b8158ffd8afbf4bedb0ebb187e"
+      "url": "https://github.com/weisunglee/CasterWall-Plugins/releases/download/plugin-youtube-0.1.11/youtube-0.1.11.cwplugin",
+      "size": 87500,
+      "sha256": "6285be9b8cdb6a9090573f68c3d0a3740cfc89d3a2f6e8c5bf3899e9f95af7ee"
     }
   ]
 }
